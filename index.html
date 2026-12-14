@@ -1,44 +1,189 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student E-Portfolio | Computer Science & Data Engineering</title>
+    <!-- Tailwind CSS via CDN for instant styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body>
-  <header>
-    <h1>Your Name</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-indigo-600 tracking-tight">YourName.dev</a>
+            <div class="space-x-6 text-sm font-medium text-slate-600 hidden md:block">
+                <a href="#about" class="hover:text-indigo-600 transition">About</a>
+                <a href="#skills" class="hover:text-indigo-600 transition">Skills</a>
+                <a href="#projects" class="hover:text-indigo-600 transition">Projects</a>
+                <a href="#coursework" class="hover:text-indigo-600 transition">Coursework</a>
+                <a href="#contact" class="hover:text-indigo-600 transition">Contact</a>
+            </div>
+        </div>
     </nav>
-  </header>
 
-  <main>
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
+    <!-- Hero Section -->
+    <header id="about" class="max-w-5xl mx-auto px-6 py-20 md:py-28 flex flex-col md:flex-row items-center gap-10">
+        <div class="flex-1 space-y-6">
+            <div class="inline-block px-3 py-1 text-xs font-semibold tracking-wider text-indigo-600 uppercase bg-indigo-50 rounded-full">
+                Computer Science & Data Engineering Student
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 leading-tight">
+                Hi, I'm <span class="text-indigo-600">Your Name</span>.<br>
+                Building data pipelines & software solutions.
+            </h1>
+            <p class="text-lg text-slate-600 leading-relaxed">
+                I am a Year 1 Computer Science student passionate about data engineering, system architecture, and solving analytical problems with clean code.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-2">
+                <a href="#projects" class="px-6 py-3 bg-indigo-600 text-white font-medium rounded-lg hover:bg-indigo-700 transition shadow-sm">
+                    View My Projects
+                </a>
+                <a href="https://github.com/yourusername" target="_blank" class="px-6 py-3 bg-white text-slate-700 font-medium rounded-lg border border-slate-300 hover:bg-slate-50 transition flex items-center gap-2">
+                    <i class="fab fa-github text-lg"></i> GitHub Profile
+                </a>
+            </div>
+        </div>
+        <!-- Profile Avatar Placeholder -->
+        <div class="w-48 h-48 md:w-64 md:h-64 rounded-2xl bg-gradient-to-tr from-indigo-600 to-blue-400 flex items-center justify-center text-white shadow-lg shrink-0">
+            <i class="fas fa-user-astronaut text-7xl opacity-90"></i>
+            <!-- Replace the icon above with an <img> tag once you add your photo:
+            <img src="profile.jpg" alt="Your Name" class="w-full h-full object-cover rounded-2xl"> 
+            -->
+        </div>
+    </header>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="bg-white py-16 border-y border-slate-200">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-8">Technical Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Category 1 -->
+                <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
+                    <div class="w-10 h-10 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 mb-2">Programming</h3>
+                    <p class="text-sm text-slate-600">C, C++, Python, HTML/CSS, SQL</p>
+                </div>
+                <!-- Category 2 -->
+                <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
+                    <div class="w-10 h-10 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 mb-2">Data Engineering</h3>
+                    <p class="text-sm text-slate-600">Data Lifecycle Design, ETL/ELT Concepts, Medallion Architecture (Bronze/Silver/Gold)</p>
+                </div>
+                <!-- Category 3 -->
+                <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
+                    <div class="w-10 h-10 bg-emerald-100 text-emerald-600 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 mb-2">Systems & Tools</h3>
+                    <p class="text-sm text-slate-600">Digital Logic Design, Git & GitHub, Draw.io, Linux Basics</p>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section id="work">
-      <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
-      </article>
+    <!-- Projects Section -->
+    <section id="projects" class="max-w-5xl mx-auto px-6 py-20">
+        <h2 class="text-2xl font-bold text-slate-900 mb-2">Featured Projects</h2>
+        <p class="text-slate-600 mb-10">Academic and personal projects demonstrating architecture and programming skills.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Project Card 1 -->
+            <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="px-2.5 py-1 text-xs font-medium bg-indigo-50 text-indigo-700 rounded">Data Engineering</span>
+                        <a href="https://github.com/yourusername/project-repo" target="_blank" class="text-slate-400 hover:text-slate-700">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Smart Meter IoT Data Lifecycle Architecture</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Designed an end-to-end data pipeline architecture for TNB smart meter IoT readings—covering 30-minute interval ingestion, Medallion storage layers, VEE transformation, security, and orchestration undercurrents.
+                    </p>
+                </div>
+                <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex flex-wrap gap-2">
+                    <span class="text-xs font-medium text-slate-600 bg-white px-2 py-1 rounded border border-slate-200">Data Architecture</span>
+                    <span class="text-xs font-medium text-slate-600 bg-white px-2 py-1 rounded border border-slate-200">IoT Pipelines</span>
+                    <span class="text-xs font-medium text-slate-600 bg-white px-2 py-1 rounded border border-slate-200">Draw.io</span>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="px-2.5 py-1 text-xs font-medium bg-blue-50 text-blue-700 rounded">C++ Programming</span>
+                        <a href="https://github.com/yourusername/cpp-system" target="_blank" class="text-slate-400 hover:text-slate-700">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Ticketing & Loyalty Management System</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Developed a modular C++ console application featuring automated group discount calculations, transaction summaries, and loyalty program integration using structured functions and pass-by-reference state updates.
+                    </p>
+                </div>
+                <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex flex-wrap gap-2">
+                    <span class="text-xs font-medium text-slate-600 bg-white px-2 py-1 rounded border border-slate-200">C++</span>
+                    <span class="text-xs font-medium text-slate-600 bg-white px-2 py-1 rounded border border-slate-200">Modular Design</span>
+                    <span class="text-xs font-medium text-slate-600 bg-white px-2 py-1 rounded border border-slate-200">Algorithms</span>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
+    <!-- Coursework Section -->
+    <section id="coursework" class="bg-white py-16 border-t border-slate-200">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-6">Relevant Coursework</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="p-4 rounded-lg border border-slate-200 bg-slate-50">
+                    <div class="text-xs font-semibold text-indigo-600 mb-1">SCST1133</div>
+                    <div class="font-bold text-slate-900 text-sm">Introduction to Data Engineering</div>
+                </div>
+                <div class="p-4 rounded-lg border border-slate-200 bg-slate-50">
+                    <div class="text-xs font-semibold text-indigo-600 mb-1">Programming</div>
+                    <div class="font-bold text-slate-900 text-sm">Programming Technique I (C++)</div>
+                </div>
+                <div class="p-4 rounded-lg border border-slate-200 bg-slate-50">
+                    <div class="text-xs font-semibold text-indigo-600 mb-1">Hardware</div>
+                    <div class="font-bold text-slate-900 text-sm">Digital Logic Design</div>
+                </div>
+                <div class="p-4 rounded-lg border border-slate-200 bg-slate-50">
+                    <div class="text-xs font-semibold text-indigo-600 mb-1">Mathematics</div>
+                    <div class="font-bold text-slate-900 text-sm">Discrete Structures</div>
+                </div>
+            </div>
+        </div>
     </section>
-  </main>
 
-  <footer><p>© 2026 Your Name</p></footer>
+    <!-- Footer / Contact -->
+    <footer id="contact" class="bg-slate-900 text-slate-300 py-12">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+                <h3 class="text-white font-bold text-lg">Get In Touch</h3>
+                <p class="text-sm text-slate-400 mt-1">Open to internships, collaborative projects, and learning opportunities.</p>
+            </div>
+            <div class="flex gap-4">
+                <a href="mailto:your.email@example.com" class="px-4 py-2 bg-indigo-600 text-white text-sm font-medium rounded-lg hover:bg-indigo-700 transition">
+                    <i class="fas fa-envelope mr-2"></i>Email Me
+                </a>
+                <a href="https://linkedin.com/in/yourprofile" target="_blank" class="px-4 py-2 bg-slate-800 text-white text-sm font-medium rounded-lg hover:bg-slate-700 transition">
+                    <i class="fab fa-linkedin mr-2"></i>LinkedIn
+                </a>
+            </div>
+        </div>
+        <div class="max-w-5xl mx-auto px-6 mt-8 pt-8 border-t border-slate-800 text-xs text-slate-500 text-center">
+            © 2026 Your Name. Hosted on GitHub Pages.
+        </div>
+    </footer>
+
 </body>
 </html>
