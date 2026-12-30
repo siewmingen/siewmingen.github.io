@@ -1,0 +1,712 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Siew Ming En | Data Engineering Portfolio</title>
+
+<meta name="description" content="Personal e-portfolio of Siew Ming En, Data Engineering student at Universiti Teknologi Malaysia.">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #14213d;
+    --teal: #54d6c8;
+    --bg: #f7f9fc;
+    --white: #ffffff;
+    --text: #283449;
+    --muted: #718096;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(20,33,61,.96);
+    backdrop-filter: blur(12px);
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--teal);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--teal);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 88vh;
+    background: linear-gradient(135deg,#14213d,#263e64);
+    color: white;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: var(--teal);
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(38px,6vw,65px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--teal);
+}
+
+.hero h3 {
+    font-weight: 500;
+    color: #d3dfed;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #d3dfed;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.profile {
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid var(--teal);
+    box-shadow: 0 15px 50px #0005;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 8px;
+    background: var(--teal);
+    color: var(--navy);
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #54d6c844;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 85px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 34px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+.about-box {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    font-size: 16px;
+    color: #566276;
+}
+
+/* CARDS */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 24px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 28px;
+    border: 1px solid #e8edf4;
+    box-shadow: 0 5px 25px #14213d08;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px #14213d12;
+}
+
+.card h3 {
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* EDUCATION */
+
+#education {
+    background: #edf2f8;
+}
+
+/* SKILLS */
+
+.skill {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 5px 3px;
+    background: #e3f8f5;
+    color: #137b72;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* PROJECTS */
+
+.project-number {
+    color: #159d91;
+    font-weight: 800;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: #159d91;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* ACHIEVEMENTS */
+
+#achievements {
+    background: #edf2f8;
+}
+
+/* CERTIFICATES */
+
+.certificate {
+    border-left: 4px solid var(--teal);
+}
+
+/* CONTACT */
+
+#contact {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+}
+
+#contact h2 {
+    color: white;
+}
+
+#contact p {
+    color: #d3dfed;
+}
+
+.contact-details {
+    margin: 25px 0;
+    line-height: 2.3;
+}
+
+.contact-details a {
+    color: var(--teal);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0d172b;
+    color: #aab8ca;
+    font-size: 13px;
+}
+
+/* ANIMATION */
+
+.reveal {
+    animation: appear .8s ease both;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 70px 7%;
+    }
+
+    .profile {
+        width: 200px;
+        height: 200px;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="logo">SME.</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+
+    <div class="hero-content reveal">
+
+        <div class="eyebrow">
+            WELCOME TO MY E-PORTFOLIO
+        </div>
+
+        <h1>
+            Hi, I'm <span>Siew Ming En.</span>
+        </h1>
+
+        <h3>Data Engineering Student | UTM</h3>
+
+        <p>
+            Welcome to my personal e-portfolio.
+            I am a Data Engineering student at
+            Universiti Teknologi Malaysia,
+            passionate about technology, data
+            and continuous learning.
+        </p>
+
+        <a href="#about" class="btn">
+            Explore My Portfolio →
+        </a>
+
+    </div>
+
+    <!-- Replace with your own photo -->
+    <img src="profile.jpg"
+         alt="Siew Ming En Profile"
+         class="profile">
+
+</div>
+
+<!-- ABOUT ME -->
+
+<section id="about">
+
+    <div class="section-heading">
+        <h2>About Me</h2>
+        <p>Get to know me better</p>
+    </div>
+
+    <div class="about-box">
+
+        <p>
+            Hello! My name is <strong>Siew Ming En</strong>.
+            I am currently pursuing Data Engineering
+            at Universiti Teknologi Malaysia (UTM).
+
+            <br><br>
+
+            I am interested in exploring the world of
+            technology, data management, programming
+            and problem-solving.
+
+            <br><br>
+
+            Through my academic journey, I aim to
+            develop my technical knowledge, improve
+            my communication skills and gain valuable
+            experiences through individual and
+            collaborative projects.
+
+            <br><br>
+
+            This portfolio showcases my educational
+            background, skills, projects and achievements.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <div class="section-heading">
+        <h2>Education</h2>
+        <p>My academic journey</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>Universiti Teknologi Malaysia</h3>
+            <p>UTM Johor Bahru</p>
+            <p>Programme: Data Engineering</p>
+            <p>Duration: [Your Study Years]</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Previous Education</h3>
+            <p>School: [Your School Name]</p>
+            <p>Qualification: [Your Qualification]</p>
+            <p>Year: [Your Study Years]</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <div class="section-heading">
+        <h2>My Skills</h2>
+        <p>Knowledge and abilities I am developing</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Technical Skills</h3>
+
+            <span class="skill">Python</span>
+            <span class="skill">Java</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">SQL</span>
+            <span class="skill">Data Analysis</span>
+
+            <p>Update these skills according to your actual experience.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🤝</div>
+            <h3>Soft Skills</h3>
+
+            <span class="skill">Teamwork</span>
+            <span class="skill">Communication</span>
+            <span class="skill">Leadership</span>
+            <span class="skill">Problem Solving</span>
+            <span class="skill">Time Management</span>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌟</div>
+            <h3>Personal Development</h3>
+
+            <span class="skill">Critical Thinking</span>
+            <span class="skill">Creativity</span>
+            <span class="skill">Adaptability</span>
+            <span class="skill">Self Learning</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <div class="section-heading">
+        <h2>My Projects</h2>
+        <p>A showcase of my academic and personal work</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="project-number">PROJECT 01</div>
+            <h3>[Project Name]</h3>
+            <p>
+                Describe your project, its objectives,
+                technologies used and the knowledge
+                you gained from completing it.
+            </p>
+            <a href="#" class="project-link">
+                View Project →
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="project-number">PROJECT 02</div>
+            <h3>[Project Name]</h3>
+            <p>
+                Introduce another academic or
+                programming project. Explain
+                your contribution and results.
+            </p>
+            <a href="#" class="project-link">
+                View Project →
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="project-number">PROJECT 03</div>
+            <h3>[Project Name]</h3>
+            <p>
+                Showcase your teamwork,
+                creativity and technical
+                problem-solving experience.
+            </p>
+            <a href="#" class="project-link">
+                View Project →
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACHIEVEMENTS -->
+
+<section id="achievements">
+
+    <div class="section-heading">
+        <h2>Achievements</h2>
+        <p>Milestones and accomplishments</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="icon">🏆</div>
+            <h3>[Achievement 01]</h3>
+            <p>
+                Describe an academic achievement,
+                competition or recognition.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌟</div>
+            <h3>[Achievement 02]</h3>
+            <p>
+                Include your participation in
+                university activities or events.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎯</div>
+            <h3>[Achievement 03]</h3>
+            <p>
+                Highlight your personal growth
+                and important milestones.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATES -->
+
+<section id="certificates">
+
+    <div class="section-heading">
+        <h2>Certificates</h2>
+        <p>Courses, training and certifications</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card certificate">
+            <div class="icon">📜</div>
+            <h3>[Certificate Name]</h3>
+            <p>Issuing Organisation: [Organisation]</p>
+            <p>Year: [Year]</p>
+            <a href="#" class="project-link">
+                View Certificate →
+            </a>
+        </div>
+
+        <div class="card certificate">
+            <div class="icon">📜</div>
+            <h3>[Certificate Name]</h3>
+            <p>Issuing Organisation: [Organisation]</p>
+            <p>Year: [Year]</p>
+            <a href="#" class="project-link">
+                View Certificate →
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="section-heading">
+        <h2>Contact Me</h2>
+        <p>Let's connect and share ideas</p>
+    </div>
+
+    <div class="contact-details">
+
+        <p>
+            Email:
+            <a href="mailto:your-email@example.com">
+                your-email@example.com
+            </a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/yourusername">
+                My GitHub Profile
+            </a>
+        </p>
+
+        <p>
+            University:
+            Universiti Teknologi Malaysia
+        </p>
+
+    </div>
+
+    <a href="mailto:your-email@example.com"
+       class="btn">
+        Send Me an Email
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Siew Ming En.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        Designed & Developed by Siew Ming En
+    </p>
+
+</footer>
+
+</body>
+</html>
